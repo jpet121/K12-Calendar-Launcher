@@ -1,8 +1,35 @@
-# K–12 Calendar Launcher · Bulk event assignments for Oracle HCM
+# K–12 Calendar Launcher
 
-**Scenario.** A school district needs one holiday on 30 employee calendars and spring break on only four. In Excel, the administrator enters each event once and marks an **X** for each calendar that should receive it.
+Assign school holidays to multiple Oracle calendars in Excel and review the batch before submitting it to Oracle HCM.
 
-**Value.** The administrator can review all 34 assignments together and submit one build for the new calendars and events in Oracle Fusion Cloud Human Capital Management (HCM). A blank cell leaves an existing assignment alone.
+**Who it helps**
+
+School district payroll and calendar administrators.
+
+## Why it matters
+
+One holiday may apply to every calendar while a break applies to only four.
+
+Enter each event once and mark the calendars that need it.
+
+## Quick start
+
+Use the sample workbook below. You can check it offline.
+
+1. Open the [sample workbook](app/templates/Calendar_Build_Sample.xlsx).
+2. Follow the [offline check](docs/run-locally.md#try-the-workbook-offline).
+
+**Expected result**
+
+The sample has three events, two calendars and four selected links.
+
+## Limits
+
+A blank cell leaves an existing assignment in place.
+
+## Help
+
+Compare your selections with the table below.
 
 **[Download the sample workbook](https://github.com/jpet121/K12-Calendar-Launcher/raw/refs/heads/main/app/templates/Calendar_Build_Sample.xlsx)** · [Download the blank template](https://github.com/jpet121/K12-Calendar-Launcher/raw/refs/heads/main/app/templates/Calendar_Build_Blank.xlsx) · [Download the launcher (.zip)](https://github.com/jpet121/K12-Calendar-Launcher/archive/refs/heads/main.zip)
 

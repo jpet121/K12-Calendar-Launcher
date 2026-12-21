@@ -1,12 +1,6 @@
 name: Offline checks
 on:
   push:
-    branches: [main]
-    paths:
-      - '**.py'
-      - '.github/workflows/verify.yml'
-      - '**.cmd'
-      - 'app/**'
   pull_request:
   workflow_dispatch:
 permissions:

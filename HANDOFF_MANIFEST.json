@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/workflows/verify.yml",
-      "bytes": 1505,
-      "sha256": "1f576e3426106f4f6a0ecaa65b85cc590a9ab98e08c568dc41ea6ff146e2f1a8"
+      "bytes": 1384,
+      "sha256": "ec39e9da9472f52d2b01224dae85cfda036f2b2e398ae195441ac5ae3a889202"
     },
     {
       "path": ".gitignore",
@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4492,
-      "sha256": "b7daa5b70d2042e29c696268732af89290ad2283baa8b81c4c0d21d5afa20276"
+      "bytes": 4141,
+      "sha256": "1b22a4be436e0532d79d43afa15b9470f783290626d2ecbf441e50ccff09070c"
     },
     {
       "path": "RUN-SELF-TEST.cmd",

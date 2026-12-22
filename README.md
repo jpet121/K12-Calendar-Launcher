@@ -14,28 +14,11 @@ Enter each event once and mark the calendars that need it.
 
 ## Quick start
 
-Use the sample workbook below. You can check it offline.
-
-1. Open the [sample workbook](app/templates/Calendar_Build_Sample.xlsx).
-2. Follow the [offline check](docs/run-locally.md#try-the-workbook-offline).
-
-**Expected result**
-
-The sample has three events, two calendars and four selected links.
-
-## Limits
-
-A blank cell leaves an existing assignment in place.
-
-## Help
-
-Compare your selections with the table below.
-
 **[Download the sample workbook](https://github.com/jpet121/K12-Calendar-Launcher/raw/refs/heads/main/app/templates/Calendar_Build_Sample.xlsx)** · [Download the blank template](https://github.com/jpet121/K12-Calendar-Launcher/raw/refs/heads/main/app/templates/Calendar_Build_Blank.xlsx) · [Download the launcher (.zip)](https://github.com/jpet121/K12-Calendar-Launcher/archive/refs/heads/main.zip)
 
 ## Try the sample before connecting to Oracle
 
-Open the workbook and check the four selected assignments. The sample uses Oracle's **Public holiday** category for all three entries.
+Open the sample workbook and compare its assignments with the table below. A blank cell leaves an existing assignment in place. The sample uses Oracle's **Public holiday** category for all three entries.
 
 | Event | Calendar A | Calendar B |
 | --- | :---: | :---: |

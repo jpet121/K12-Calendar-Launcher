@@ -30,10 +30,6 @@ The offline validator reports **3 new events, 2 new calendars, and 4 selected li
 
 ## What you can do after the build
 
-![The working Calendar Launcher shows 13 calendars, 87 distinct events, and 139 event links. It has tabs for inventory, creation, edits, deletion checks, and recovery. Record IDs are redacted.](docs/images/calendar-inventory.png)
-
-The inventory above shows why the counts differ. A distinct event can appear on more than one calendar. This is Jan Petreczko's redacted inventory capture. The smaller workbook above is a separate, fictional example.
-
 | Task | What the launcher does |
 | --- | --- |
 | **Read and export** | Search the calendars your Oracle account can see. Inspect their events and export the inventory. |
@@ -51,8 +47,4 @@ The inventory above shows why the counts differ. A distinct event can appear on 
 
 The local Python service keeps a separate record of operations for each environment. Keep private configuration, workbooks, exports, and recovery records on the operator's machine. [Setup and sign-in](docs/run-locally.md) · [Design and recovery controls](docs/design.md)
 
-## Verification
-
-[![Offline checks](https://github.com/jpet121/K12-Calendar-Launcher/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/jpet121/K12-Calendar-Launcher/actions/workflows/verify.yml)
-
-The public suite exercises workbook validation, simulated Oracle operations, shared-event edits, and interruption recovery. The Windows job runs the self-test through the shipped launcher. Testing changes against a real Oracle tenant requires a separate, authorized acceptance run. [Verified Windows and Linux jobs](https://github.com/jpet121/K12-Calendar-Launcher/actions/runs/45662542827) · [Verification scope](evidence/verification.md)
+Test changes in an authorized Oracle environment before production use.
